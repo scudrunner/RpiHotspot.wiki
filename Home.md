@@ -6,6 +6,6 @@ You need git - but if yo are an omnipy person you already have it
 
 ```
 sudo apt install git -y
-git clone https://github.com/winemug/omnipy.git
+git clone https://github.com/scudrunner/RpiHotspot.git
 bash RpiHotspot/setup.sh
 ```
